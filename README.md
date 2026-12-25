@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hey folks, I'm Cosmic548
 
-<!--
-**Cosmic548/Cosmic548** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Android developer who is never far from running
 
-Here are some ideas to get you started:
+- Haskell
+- C & Linux
+- SQL
+- Go
+- Rust & Linux
+- ⚡ I debug better after coffee.
+- 📍 Based in Oslo, Norway
+- ⚡ Loves home labs and writing
+- 🎯 Interested in Linux and type systems
+- Native Portuguese, learning Romanian
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+_Thanks for reading — feel free to look around._
